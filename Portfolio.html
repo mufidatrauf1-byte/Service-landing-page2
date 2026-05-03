@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Finalproject"/>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="My Final Project.css">
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+ <!---------------header--------------->
+ <header class="header">
+  <a href="#"><img src="cartoon.jpg" alt="logo"></a>
+  <div class="navMenu" id="navMenu">
+       <i class="bx bx-window-close" onclick="closeMenu()"></i>
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </div>
+ <i class="bx bx-menu" onclick="openMenu()"></i>
+ </header>
+ 
+ <!----------Sub header session---------->
+<section class="sub-header" id="sub-header">
+    </h1>Recent<span>Projects</span></h1>
+ </section>
+ 
+ <!------------Portfolio Session------------>
+ <section class="portfolio" id="portfolio">
+     <div class="sub-<!--  -->text-title">
+         <h2>Recent<span> Projects</span></h2></div>
+         <div class="portfolio-content">
+             <div class="row">
+             <img src="blumalone.png" alt="bloom">
+                 <div class="cover"> 
+                 <h5>Visual Designs</h5>
+                 <p>Designed provide safe, seamless access to banking services. It was designed the login process simple while ensuring strong security.</p>
+                 <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+             
+             <div class="row">
+                 <img src="paypal.png" alt="logo">
+                 <div class="cover"> 
+                 <h5>Visual Designs</h5>
+                 <p>Designed to enable smooth collaboration, interaction, teamwork, and engagement through a clean and user-friendly interface.</p>
+                 <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+             <div class="row">
+                 <img src="ht.png" alt="">
+                 <div class="cover"> 
+                 <h5>Visual Designs</h5>
+                 <p>Created a modern brand website that combines creativity and functionality to provide users with a smooth, visually appealing, and engaging browsing experience.</p>
+                 <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+            <div class="row">
+                 <img src="alone.png" alt="logo">
+                 <div class="cover"> 
+                 <h5>Visual Designs</h5>
+                 <p>Designed to enable smooth collaboration, interaction, teamwork, and engagement through a clean and user-friendly interface.</p>
+                 <a href="#"><i class="bx bx-link-external"></i></a>
+                 </div>
+             </div>
+            
+             </div>
+         </section>
+         
+
+<!------------footer----------->
+    <footer class="footer">
+  <div class="attribution">
+          <p>Design with <i class="bx bx-heart"></i> By Mufidat</p>
+      </div>
+      <div class="move-up">
+          <a href="#Sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+           </div>  
+</footer>     
+    
+<!------------JS for toggleMenu----------->
+<script>
+    var navMenu = document.getElementById("navMenu");
+
+function openMenu() {
+    navMenu.style.right = "0";
+}
+
+function closeMenu() {
+    navMenu.style.right = "-200px";
+}
+</script>
+
+   
+ 
+ 
+ 
+</body>
+</html>                  

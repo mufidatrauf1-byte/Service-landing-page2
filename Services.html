@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Finalproject"/>
+<title>My Portfolio</title>
+<link rel="stylesheet" href="My Final Project.css">
+<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+ <!---------------header--------------->
+ <header class="header">
+  <a href="#"><img src="cartoon.jpg" alt="logo"></a>
+  <div class="navMenu" id="navMenu">
+       <i class="bx bx-window-close" onclick="closeMenu()"></i>
+     <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </div>
+ <i class="bx bx-menu" onclick="openMenu()"></i>
+ </header>
+ 
+ <!----------Sub-header session---------->
+ <section class="sub-header" id="sub-header">
+    </h1><span>My</span> Services</h1>
+ </section>
+ 
+            
+ <!------------services---------->
+ <section class="services" id="services">
+     <div class="text-title">
+       <h2><span>What I</span> Do?</h2>
+              </div>
+         <div class="services-content">
+         <div class="box">
+          <div class="icons">
+             <i class="bx bx-code"></i>
+          </div>
+          <h3>Frontend Development</h3>
+          <p>I create modern, responsive websites that balance performance with design. My approach is to write clean, efficient code that transforms ideas into smooth, user‑friendly experiences.</p>
+         <a href="#" class="btn">Start a Project</a>
+          </div>
+          <div class="box">
+          <div class="icons">
+             <i class="bx bx-devices"></i>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>I’m passionate about designing experiences that feel simple, intuitive, and enjoyable. To me, UI/UX design is about understanding how people think and what they need, then shaping interfaces that make technology feel effortless.
+          </p>
+         <a href="#" class="btn">Read More</a>
+          </div>
+          <div class="box">
+          <div class="icons">
+             <i class="bx bx-pen"></i>
+          </div>
+          <h3>Graphics Design</h3>
+          <p>I enjoy using design to turn ideas into visuals that speak to people. For me, graphic design is more about colors and layouts it’s about telling a story and creating a feeling. I love blending creativity with clarity, shaping designs that are not only eye‑catching but also meaningful and easy to connect with.</p>
+         <a href="#" class="btn">Read More</a>
+          </div>
+          </div>
+          </section>
+    <section class="about" id="about">
+       <div class="about-img">
+          <img src="muslimah.jpeg" alt="beautiful">
+       </div>
+       <div class="about-text">
+           <h4><span>I'm a </span>Design Technologist</h4>
+           <p>I'm a Muslimah, who values kindness, growth, and curiosity. My faith shapes the way I see the world with gratitude, patience, and a sense of purpose.<br><br> I enjoy learning, connecting with people, and finding joy in the little things.<br><br>I’m thoughtful and easy to talk to, and I try to live each day with sincerity and compassion.</p>
+           <a href="a" class="btn">Let's talk</a></section>
+    
+   <section class="others" id="others">
+       <div class="sub-text-title">
+           <h2>Other<span> Services</span></h2>
+       </div>
+       <div class="others-img">
+          <img src="download.jpeg" alt="logo">
+          <span class="circle-spin"></span>
+       </div>
+       <div class="others-text">
+           <h3>Web Development<span> Training</span></h3>
+           <p>I combine creativity and technical skills to deliver modern and effective digital solutions.</p><br>
+           
+       </div>
+       <div>
+           <a href="#" class="btn">Enrol Now</a>
+       </div>
+   </section>     
+          
+           
+<!------------footer----------->
+    <footer class="footer">
+  <div class="attribution">
+          <p>Design with <i class="bx bx-heart"></i> By Mufidat</p>
+      </div>
+      <div class="move-up">
+          <a href="#Sub-header"><i class="bx bx-up-arrow-alt"></i></a>
+           </div>  
+</footer>     
+    
+<!------------JS for toggleMenu----------->
+<script>
+    var navMenu = document.getElementById("navMenu");
+
+function openMenu() {
+    navMenu.style.right = "0";
+}
+
+function closeMenu() {
+    navMenu.style.right = "-200px";
+}
+</script>
+
+   
+ 
+ 
+ 
+</body>
+</html>                   
